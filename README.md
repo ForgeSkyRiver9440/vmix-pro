@@ -75,3 +75,4 @@ Keep the pre-upgrade backup archive and the installer for the previous version. 
 Vmix Pro is a product of Studio Coast Pty Ltd. NDI is a trademark of Vizrt NDI AB. Windows is a trademark of Microsoft Corporation. Version numbers and release dates listed here reflect the publisher's release history and may differ from regional store listings.
 
 <!-- m:bed1c31da0 -->
+
